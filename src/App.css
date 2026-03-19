@@ -1,0 +1,12 @@
+#root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.btnprocess,
+.mainbox{
+  margin-inline: 1.5%;
+}
+.btndel{
+  font-size: 2em;
+}
